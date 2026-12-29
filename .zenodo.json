@@ -1,0 +1,30 @@
+{
+  "upload_type": "dataset",
+  "title": "Raw C-band weather radar data of the XRAD network (Catalonia), 21 September 2025",
+  "creators": [
+    {
+      "name": "Meteorological Service of Catalonia (Meteocat)"
+    }
+  ],
+  "description": "<p>Raw volume scans from the four C-band weather radars (CDV, LMI, PBE and PDA) of the XRAD network, operated by the Meteorological Service of Catalonia (Meteocat). The dataset contains 120 files in Vaisala Sigmet IRIS RAW format, covering 21 September 2025 from 16:00 to 17:00 UTC.</p><p>The files are the radar input for the illustrative case (16:06 UTC) processed with the QI_radar software, version 1.0.1. The digital elevation model required by the software is not included.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "weather radar",
+    "C-band",
+    "radar reflectivity",
+    "IRIS RAW",
+    "XRAD",
+    "Catalonia"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25761249",
+      "relation": "isSupplementedBy",
+      "resource_type": "software",
+      "scheme": "doi"
+    }
+  ]
+}
