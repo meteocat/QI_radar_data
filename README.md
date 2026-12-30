@@ -2,7 +2,7 @@
 
 Raw volume scans from the four C-band weather radars of the XRAD network, operated by the Meteorological Service of Catalonia (Meteocat). The files cover 21 September 2025, from 16:00 to 17:00 UTC.
 
-They are the radar input for the illustrative case (16:06 UTC) processed with the [QI_radar](https://github.com/meteocat/QI_radar) software, version 1.0.1 ([10.5281/zenodo.25761249](https://doi.org/10.5281/zenodo.25761249)).
+They are the radar input for the illustrative case (16:06 UTC) processed with the [QI_radar](https://github.com/meteocat/QI_radar) software, version 1.0.2 ([10.5281/zenodo.25801973](https://doi.org/10.5281/zenodo.25801973)).
 
 ## Contents
 
